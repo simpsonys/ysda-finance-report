@@ -1,0 +1,4 @@
+functions-framework>=3.0.0
+requests>=2.31.0
+yfinance>=0.2.38
+google-genai>=0.1.1
